@@ -488,7 +488,7 @@ export const AWARDS: Award[] = [
 export const ACTIVITIES: ProfessionalActivity[] = [
   {
     category: "Area Chair",
-    items: ["NeurIPS 2025", "ICLR 2026", "NeurIPS 2026", "ICLR 2027"]
+    items: ["NeurIPS 2025", "ICLR 2026", "NeurIPS 2026", "ICLR 2027", "ICML 2027"]
   },
   {
     category: "Conference Review",
