@@ -28,6 +28,7 @@ export const SOCIAL_LINKS: SocialLink[] = [
 ];
 
 export const NEWS: NewsItem[] = [
+  { id: 'n32', date: "2026.12", content: "N3D-VLM has been accepted to AAAI 2027.", link: "https://n3d-vlm.github.io/" },
   { id: 'n30', date: "2026.08", content: "We released UI-Mate, a GUI agent model with strong general computer-use performance, receiving over 80K downloads in just 10 days.", link: "https://huggingface.co/bartowski/tencent_UI-Mate-9B-GGUF" },
   { id: 'n31', date: "2026.08", content: "I will serve as an Area Chair at ICLR 2027." },
   { id: 'n0', date: "2026.04", content: "I will serve as an Area Chair at NeurIPS 2026." },
@@ -158,8 +159,8 @@ export const PUBLICATIONS: Publication[] = [
     id: 'new1',
     title: "N3D-VLM: Native 3D Grounding Enables Accurate Spatial Reasoning in Vision-Language Models",
     authors: [coAuthor("Yuxin Wang"), me, coAuthor("Boqiang Zhang"), coAuthor("Tianyuan Qu"), coAuthor("Hanxun Yu"), coAuthor("Zhenpeng Huang"), coAuthor("Meng Yu"), coAuthor("Dan Xu"), coAuthor("Dong Yu")],
-    venue: "arXiv 2025",
-    year: 2025,
+    venue: "AAAI 2027",
+    year: 2027,
     abstract: "We present N3D-VLM, a framework that empowers native 3D grounding to enable accurate spatial reasoning in Vision-Language Models.",
     tags: ["VLM", "3D Grounding", "Spatial Reasoning"],
     category: CATEGORY_VLM,
