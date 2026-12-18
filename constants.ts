@@ -28,7 +28,6 @@ export const SOCIAL_LINKS: SocialLink[] = [
 ];
 
 export const NEWS: NewsItem[] = [
-  { id: 'n32', date: "2026.12", content: "N3D-VLM has been accepted to AAAI 2027.", link: "https://n3d-vlm.github.io/" },
   { id: 'n30', date: "2026.08", content: "We released UI-Mate, a GUI agent model with strong general computer-use performance, receiving over 80K downloads in just 10 days.", link: "https://huggingface.co/bartowski/tencent_UI-Mate-9B-GGUF" },
   { id: 'n31', date: "2026.08", content: "I will serve as an Area Chair at ICLR 2027." },
   { id: 'n0', date: "2026.04", content: "I will serve as an Area Chair at NeurIPS 2026." },
